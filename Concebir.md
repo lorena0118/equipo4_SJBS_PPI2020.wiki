@@ -4,7 +4,7 @@
 ### Sexubicate
 
 ## Diagrama de Espina de Pescado
-![Diagrama Causa y efecto.](https://drive.google.com/drive/folders/1tZjFjJAL4qfEhIvxnUyREEs0tauArNZK)
+![Diagrama Causa y efecto](https://drive.google.com/file/d/1bE_nwbBIr3Gu9HoBViuFjVxHuWr-seob/view?usp=sharing)
 
 ## Declaración de la situación del problema
 Según índices de embarazo en adolescente emitidos por la alcaldía de Medellín, se registró
@@ -25,7 +25,7 @@ pasando de 19.1% en 2015 a 15.8% en 2018, es decir, de 6.334 casos a 4.410 en 2
 pesar de la reducción, la cifra continúa siendo preocupante.
 
 ## Identificación de los interesados
-![identificación de los interesados](https://drive.google.com/drive/folders/1tZjFjJAL4qfEhIvxnUyREEs0tauArNZK)
+![identificación de los interesados](https://drive.google.com/file/d/1kEA6e6G20O93IcmE9YAl5IGZkhXruRxG/view?usp=sharing)
 
 ## Visión del Producto
 
