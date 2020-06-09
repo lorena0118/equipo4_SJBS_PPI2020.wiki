@@ -19,7 +19,7 @@ brindando una herramienta a cualquier tipo de publico, con
 la cual puedan interactuar y aprender
 
 
-## Encargados:
+## Integrantes:
 
 ### Sara Carolina Durango morales
 ### Luisa Fernanda Zapata
