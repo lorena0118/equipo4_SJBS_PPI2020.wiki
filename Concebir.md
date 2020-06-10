@@ -1,10 +1,12 @@
-## Declaración del problema e identificación de la solución:
+## Declaración del problema e identificación de la solución.
 
 ## Sexubicate.
 
 
 ## Diagrama de Espina de Pescado
 ![Diagrama Causa y efecto](https://drive.google.com/file/d/1bE_nwbBIr3Gu9HoBViuFjVxHuWr-seob/view?usp=sharing)
+
+***
 
 ## Declaración de la situación del problema
 > Según índices de embarazo en adolescente emitidos por la alcaldía de Medellín, se registró
@@ -24,8 +26,14 @@
 > es decir, de 6.334 casos en 2015 a 4.410 en 2018, a
 > pesar de la reducción, la cifra continúa siendo preocupante.
 
+***
+
+
 ## Identificación de los interesados
 ![identificación de los interesados](https://drive.google.com/file/d/1kEA6e6G20O93IcmE9YAl5IGZkhXruRxG/view?usp=sharing)
+
+
+***
 
 ## Visión del Producto
 
