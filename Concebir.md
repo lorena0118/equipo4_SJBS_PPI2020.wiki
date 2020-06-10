@@ -1,7 +1,7 @@
 ## Declaración del problema e identificación de la solución:
 
-## Título del proyecto
-### Sexubicate
+## Sexubicate.
+
 
 ## Diagrama de Espina de Pescado
 ![Diagrama Causa y efecto](https://drive.google.com/file/d/1bE_nwbBIr3Gu9HoBViuFjVxHuWr-seob/view?usp=sharing)
@@ -21,7 +21,7 @@ maternidad en mujeres adolescentes estaba asociada con mayores riesgos de deserc
 escolar y dificultades para conseguir trabajos bien remunerados y salir de la pobreza.
 Es importante resaltar que durante los últimos tres años, cuando Medellín estuvo
 representada por el alcalde Federico Gutiérrez, hubo una disminución del 30% de casos,
-pasando de 19.1% en 2015 a 15.8% en 2018, es decir, de 6.334 casos a 4.410 en 2018, a
+es decir, de 6.334 casos en 2015 a 4.410 en 2018, a
 pesar de la reducción, la cifra continúa siendo preocupante.
 
 ## Identificación de los interesados
@@ -33,6 +33,3 @@ pesar de la reducción, la cifra continúa siendo preocupante.
 
 ## Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
 
-## Informe: Declaración del problema e identificación de la solución - Tablero Scrum
-
-## Módulos Responsables:  IR
