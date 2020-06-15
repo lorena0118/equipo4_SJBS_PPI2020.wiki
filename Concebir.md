@@ -35,9 +35,11 @@
 
 ***
 
-## Visión del Producto
+## Visión del Producto.
+
+Es un proyecto que busca por medio de las herramientas tecnológicas brindar una solución parcial a la falta de educación sexual en adolescentes. Sexubicate como se hace llamar nuestro proyecto es una página web que integra diferentes metodologías interactivas para facilitar el aprendizaje y fácil acceso a información en cuanto a sexualidad, que es a su vez el factor diferenciador de otros proyectos.
 
 ## Validación con al menos 5 usuarios.
 
-## Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
+
 
