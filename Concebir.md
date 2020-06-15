@@ -1,7 +1,20 @@
-## Declaración del problema e identificación de la solución.
+#  Sexubicate.
 
-## Sexubicate.
+## Objetivo:
 
+Diseñar una App que tenga como fin brindar a adolescentes y jóvenes, una fuente de
+información acerca de sexualidad en general, sirviendo como método preventivo del
+embarazo en adolescentes, contagio de ETS, cambios hormonales que sob problemas
+causados principalmente por la falta de educación sexual desde el hogar. 
+
+## Objetivos especificos:
+* Analizar las necesidades sociales.
+* Diseñar una página web que dé solución parcial al problema social elegido.
+* Desarrollar el entorno del aplicativo codificando los algoritmos necesarios para el
+funcionamiento del programa.
+* Detectar errores con el fin de corregirlos al instante.
+* Validar la funcionalidad, jugabilidad, accesibilidad de la aplicación con los usuarios.
+* Implementar la página web en los dispositivos móviles
 
 ## Diagrama de Espina de Pescado
 ![Diagrama Causa y efecto](https://drive.google.com/file/d/1bE_nwbBIr3Gu9HoBViuFjVxHuWr-seob/view?usp=sharing)
