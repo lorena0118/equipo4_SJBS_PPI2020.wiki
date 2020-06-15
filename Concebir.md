@@ -30,7 +30,7 @@
 
 
 ## Identificación de los interesados
-![identificación de los interesados](https://drive.google.com/file/d/1kEA6e6G20O93IcmE9YAl5IGZkhXruRxG/view?usp=sharing)
+![identificación de los interesados](https://drive.google.com/file/d/1zUbMT06IPUN203mLnaMEDTdZ1469blYL/view?usp=sharing)
 
 
 ***
