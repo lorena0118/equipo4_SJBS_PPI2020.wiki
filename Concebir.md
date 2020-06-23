@@ -16,7 +16,7 @@ Diseñar una aplicativo web que tenga como fin brindar a adolescentes y jóvenes
 
 
 ## Diagrama de Espina de Pescado
-![Diagrama Causa y efecto](https://drive.google.com/file/d/1bE_nwbBIr3Gu9HoBViuFjVxHuWr-seob/view?usp=sharing)
+![Diagrama Causa y efecto](https://github.com/lorena0118/Documentacion/blob/master/imagenes/Diagrama%20de%20pescado.png?raw=true)
 
 
 ***
