@@ -32,7 +32,7 @@ Es importante resaltar que durante los últimos tres años, cuando Medellín est
 
 
 ## Identificación de los interesados
-![identificación de los interesados](https://drive.google.com/file/d/1u1SoP10XK4js9p42X__n0Y62Ok_hgfvv/view?usp=sharing)
+![identificación de los interesados](https://github.com/lorena0118/Documentacion/blob/master/imagenes/Identificaci%C3%B3n%20de%20interesados.png?raw=true)
 
 
 ***
