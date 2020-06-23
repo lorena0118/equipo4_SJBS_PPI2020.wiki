@@ -18,6 +18,7 @@ Diseñar una aplicativo web que tenga como fin brindar a adolescentes y jóvenes
 ## Diagrama de Espina de Pescado
 ![Diagrama Causa y efecto](https://drive.google.com/file/d/1bE_nwbBIr3Gu9HoBViuFjVxHuWr-seob/view?usp=sharing)
 
+
 ***
 
 ## Declaración de la situación del problema
@@ -31,7 +32,7 @@ Es importante resaltar que durante los últimos tres años, cuando Medellín est
 
 
 ## Identificación de los interesados
-![identificación de los interesados](https://drive.google.com/file/d/1zUbMT06IPUN203mLnaMEDTdZ1469blYL/view?usp=sharing)
+![identificación de los interesados](https://drive.google.com/file/d/1u1SoP10XK4js9p42X__n0Y62Ok_hgfvv/view?usp=sharing)
 
 
 ***
