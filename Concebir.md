@@ -41,7 +41,7 @@ Es importante resaltar que durante los últimos tres años, cuando Medellín est
 
 Es un proyecto que busca por medio de las herramientas tecnológicas brindar una solución parcial a la falta de educación sexual en adolescentes. Sexubicate como se hace llamar nuestro proyecto es una página web que integra diferentes metodologías interactivas para facilitar el aprendizaje y fácil acceso a información en cuanto a sexualidad, que es a su vez el factor diferenciador de otros entornos web.
 
-![Tablero -Visión del producto.](https://github.com/lorena0118/Documentacion/blob/master/imagenes/vision%20del%20producto..JPG?raw=true)
+![Tablero -Visión del producto.](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/vision%20del%20producto..JPG?raw=true)
 
 ***
 
