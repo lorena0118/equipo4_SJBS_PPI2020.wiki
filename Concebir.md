@@ -78,6 +78,5 @@ Es importante resaltar que durante los últimos tres años, cuando Medellín est
                         </ul>
                     </td>
 
-                </tr>
-            </Table>
+                
 
