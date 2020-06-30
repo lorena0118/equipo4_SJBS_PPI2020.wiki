@@ -34,10 +34,147 @@ Es importante resaltar que durante los últimos tres años, cuando Medellín est
 ## Identificación de los interesados
 ![identificación de los interesados](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Identificaci%C3%B3n%20de%20interesados.png?raw=true)
 
-
 ***
 
-## Visión del Producto.
+
+## Descripción de los interesados
+<table>
+  <tr>
+    <td colspan="2"> Descripción de un interesado
+  </tr>
+  <tr>
+   <td>Nombre</td>
+   <td>Desarrollador</td>
+  <tr>
+   <td>Función</td>
+   <td>Administración del sistema</td>
+  </tr>
+  <tr>
+   <td>Relevancia</td>
+   <td>Alta</td>
+  </tr>
+  <tr>
+   <td>Rol en el sistema</td>
+   <td>Encargado de desarrollar el aplicativo.</td>
+  </tr>
+  <tr>
+   <td>Contactos</td>
+   <td>Pagina web, sexubicate@gmail.com</td>
+  </tr>
+  <tr>
+  <td>Responsabilidades</td>
+  <td>Crear espacios de estudio e información para el
+cliente, dar retroalimentación sobre la plataforma, y
+hacer las correspondientes actualizaciones.</td>
+  </tr>
+  <tr>
+   <td>Conocimientos</td>
+   <td>Conoce la metodología de trabajo en equipo, utiliza de
+forma eficaz las plataformas para la creación del contenido
+del proyecto, conocimientos técnicos</td>
+  </tr>
+  <tr>
+   <td>Disponibilidad</td>
+   <td>24 horas</td>
+  </tr>
+  <tr>
+   <td>Objetivos</td>
+   <td>Es administrador del sistema, por lo tanto debe de
+cumplir a cabalidad los requisitos del cliente de la
+manera más rapida posible.</td>
+  </tr>
+ </table>
+
+
+<table>
+  <tr>
+    <td colspan="2"> Descripción de un interesado
+  </tr>
+  <tr>
+   <td>Nombre</td>
+   <td>Cliente</td>
+  <tr>
+   <td>Función</td>
+   <td>Usuario</td>
+  </tr>
+  <tr>
+   <td>Relevancia</td>
+   <td>Alta</td>
+  </tr>
+  <tr>
+   <td>Rol en el sistema</td>
+   <td>Usuario final del sistema (cliente)</td>
+  </tr>
+  <tr>
+   <td>Contactos</td>
+   <td>Desconocido</td>
+  </tr>
+  <tr>
+  <td>Responsabilidades</td>
+  <td>Hacer correcto uso del sistema, dar retroalimentación
+sobre la plataforma.</td>
+  </tr>
+  <tr>
+   <td>Conocimientos</td>
+   <td>Utiliza de forma eficaz las plataformas para consultas
+personales y posee conocimiento de acceso a internet</td>
+  </tr>
+  <tr>
+   <td>Disponibilidad</td>
+   <td>Depende del usuario</td>
+  </tr>
+  <tr>
+   <td>Objetivos</td>
+   <td>Como es el usuario final, el sistema debe de ser
+amigable.</td>
+  </tr>
+ </table>
+
+
+<table>
+  <tr>
+    <td colspan="2"> Descripción de un interesado
+  </tr>
+  <tr>
+   <td>Nombre</td>
+   <td>Entidad externa</td>
+  <tr>
+   <td>Función</td>
+   <td>Alta</td>
+  </tr>
+  <tr>
+   <td>Relevancia</td>
+   <td>Alta</td>
+  </tr>
+  <tr>
+   <td>Rol en el sistema</td>
+   <td>Entidad interesada y posible aliada al proyecto.</td>
+  </tr>
+  <tr>
+   <td>Contactos</td>
+   <td>Desconocido</td>
+  </tr>
+  <tr>
+  <td>Responsabilidades</td>
+  <td>Interesados en la adquisición del sistema. Si lo adquieren se
+debe de realizar un buen manejo de la plataforma según lo
+acordado.</td>
+  </tr>
+  <tr>
+   <td>Conocimientos</td>
+   <td>Conoce el funcionamiento del sistema en general.</td>
+  </tr>
+  <tr>
+   <td>Disponibilidad</td>
+   <td>Depende del usuario</td>
+  </tr>
+  <tr>
+   <td>Objetivos</td>
+   <td>Como es un usuario aliado al proyecto, es posible que
+relice una inversión para aportar mejoras al sistema.</td>
+  </tr>
+ </table>
+
 
 
 <Table>
