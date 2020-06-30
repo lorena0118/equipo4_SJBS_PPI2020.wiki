@@ -39,36 +39,45 @@ Es importante resaltar que durante los últimos tres años, cuando Medellín est
 
 ## Visión del Producto.
 
-Es un proyecto que busca por medio de las herramientas tecnológicas brindar una solución parcial a la falta de educación sexual en adolescentes. Sexubicate como se hace llamar nuestro proyecto es una página web que integra diferentes metodologías interactivas para facilitar el aprendizaje y fácil acceso a información en cuanto a sexualidad, que es a su vez el factor diferenciador de otros entornos web.
 
-![Tablero -Visión del producto.](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/vision%20del%20producto..JPG?raw=true)
+<Table>
+                <tr>
+                    <td colspan="4"> <b>Visión.</b> <br> Es un proyecto que busca por medio de las herramientas tecnológicas brindar una solución parcial a la falta de educación sexual en adolescentes. Sexubicate como se hace llamar nuestro proyecto es una página web que integra diferentes metodologías interactivas para facilitar el aprendizaje y fácil acceso a información en cuanto a sexualidad, que es a su vez el factor diferenciador de otros proyectos.</td>
+                </tr>
+                <tr>
+                    <td><b>Interesados.</b>
+                    <ul>
+                        <li>Padres de familia</li>
+                        <li>Adolescente que no han iniciado su vida sexual</li>
+                        <li>Profamilia</li>
+                        <li>profesores PJIC</li>
+                    </ul>
+                    </td>
+                    <td><b>Necesidades</b>
+                        <ul>
+                            <li>Educarse a sí mismos y a sus hijos de una manera adecuada en cuanto sexualidad</li>
+                            <li>Informarse oportunamente antes de iniciar su vida sexual</li>
+                            <li>Promocionar en la población adolescente una educación sexual sana</li>
+                        </ul>    
+                    </td>
+                    <td>
+                        <b>Caracteristicas del producto.</b>
+                        <ul>
+                            <li>Permite el acceso a la plataforma sin restricción y sin registro cuando el usuario lo desee.</li>
+                            <li>Posibilita el acceso a una compilación de  información verás referente a educación sexual y acceso a apartados interactivos de aprendizaje.</li>
+                            <li>Usar la plataforma interactiva que sirve como apoyo para las diferentes campañas de sexualidad que se realizan a nivel municipal.</li>
+                            <li>El sistema permite el manejo de perfiles de usuario</li>
+                    </td>
+                    <td>
+                        <b>Beneficios.</b>
+                        <ul>
+                            <li>Brindar herramientas que ayuden a mejorar la comunicación entre padres e hijos.</li>
+                            <li>Concientizar a los adolescentes acerca de la importancia de una vida sexual sana y segura.</li>
+                            <li>Mayor alcance de personas.</li>
+                            <li>Mejorar la calidad del conocimiento de todos los interesados.</li>
+                        </ul>
+                    </td>
 
-***
-
-## Validación con al menos 5 usuarios.
-
-
-
-<table class="egt">
-  <tr>
-    <th>Hoy</th>
-    <th>Mañana</th>
-    <th>Sábado</th>
-  </tr>
-  <tr>
-    <td>Soleado</td>
-    <td>Mayormente soleado</td>
-    <td>Parcialmente nublado</td>
-  </tr>
-  <tr>
-    <td>19°C</td>
-    <td>17°C</td>
-    <td>12°C</td>
-  </tr>
-  <tr>
-    <td>E 13 km/h</td>
-    <td>E 11 km/h</td>
-    <td>S 16 km/h</td>
-  </tr>
-</table>
+                </tr>
+            </Table>
 
