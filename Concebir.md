@@ -168,9 +168,8 @@ relice una inversión para aportar mejoras al sistema.</td>
 
 ***
 ## Visión
-
 <Table>
-                <tr>
+        <tr>
                     <td colspan="4"> <b>Visión.</b> <br> Es un proyecto que busca por medio de las herramientas tecnológicas brindar una solución parcial a la falta de educación sexual en adolescentes. Sexubicate como se hace llamar nuestro proyecto es una página web que integra diferentes metodologías interactivas para facilitar el aprendizaje y fácil acceso a información en cuanto a sexualidad, que es a su vez el factor diferenciador de otros proyectos.</td>
                 </tr>
                 <tr>
@@ -207,10 +206,6 @@ relice una inversión para aportar mejoras al sistema.</td>
                         </ul>
                     </td>
 
-
 ***
-
-
-                
 ## Validación de usuarios.
 ![Validación de usuarios](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Validaci%C3%B3n%20de%20usuarios..jpeg?raw=true)
