@@ -207,5 +207,10 @@ relice una inversión para aportar mejoras al sistema.</td>
                         </ul>
                     </td>
 
-                
 
+***
+
+
+                
+## Validación de usuarios.
+![Validación de usuarios](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Validaci%C3%B3n%20de%20usuarios..jpeg?raw=true)
