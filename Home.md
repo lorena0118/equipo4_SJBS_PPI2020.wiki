@@ -21,9 +21,9 @@
 
 ## Integrantes:
 
-### Sara Carolina Durango morales
-### Luisa Fernanda Zapata
-### Salomé Narvaez Vargas
-### yhojan Osorio
-### Lorena González
+* Sara Carolina Durango morales
+* Luisa Fernanda Zapata
+* Salomé Narvaez Vargas
+* yhojan Osorio
+* Lorena González
 
