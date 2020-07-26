@@ -231,7 +231,7 @@ relice una inversión para aportar mejoras al sistema.</td>
 
 ***
 
-
+![Mapa de historias de usuario](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Mapa%20de%20historia%20de%20usaurio.png?raw=true)
 
 
 
