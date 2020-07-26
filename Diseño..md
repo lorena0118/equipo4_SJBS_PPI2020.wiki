@@ -1,7 +1,30 @@
 ## Prototipo sucio o de baja fidelidad
 
 ***
-
+<table>
+ <tr>
+  <td>
+   ![Prototipo sucio img1](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Prototipo%20sucio0.jpeg?raw=true)
+  </td>
+  <td>
+   ![prototipo sucio img2](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Prototipo%20sucio1.jpeg?raw=true) 
+  </td>
+  <t>
+   ![prototipo sucio img3](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Prototipo%20sucio2.jpeg?raw=true)
+  </td>
+ </tr>
+ <tr>
+  <td>
+   ![prototipo sucio img4](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Prototipo%20sucio3.jpeg?raw=true)
+  </td>
+  <td>
+   ![prototipo sucio img5](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Prototipo%20sucio4.jpeg?raw=true)
+  </td>
+  <td>
+   ![prototipo sucio img6](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Prototipo%20sucio5.jpeg?raw=true)
+  </td>
+ </tr>
+</table>
 
 
 
