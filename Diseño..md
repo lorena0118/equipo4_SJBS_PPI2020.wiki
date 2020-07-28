@@ -250,25 +250,21 @@ a la misma.
   </td>
   <td>
    <ul>
-    <li>El usuario recibirá un certificado de que su comentario fue enviado correctamente y si
-no aparece deberá enviarlo de nuevo.</li>
+    <li>Verificar cuenta para realizar comentario</li>
     <li>El administrador también deberá recibir el mensaje de que la respuesta fue enviada y
 recibida.</li>
-    <li>El administrador también deberá recibir el mensaje de que la respuesta fue enviada y
-recibida.</li>
+    <li>Crear notificación al administraddor de un nuevo comentario</li>
    <ul>
   </td>
  </tr>
  <tr>
   <td>
-   Como usuario quiero que el contenido sea adaptable a cualquier dispositivo para ingresar en
-cualquier momento y/o lugar y tener una interfaz agradable dependiendo del dispositivo de
-donde ingrese.
+   Como usuario quiero tener una buena experiencia en la plataforma desde cualquier dispositivo.
   </td>
   <td>
       <ul>
     <li>Al girar el movil permitir que la pantalla se ponga horizontal</li>
-    <li>reducir el tamaño al cambiar de dispositivo</li>
+    <li>reducir o apliar el tamaño de la página al cambiar de dispositivo</li>
     <li>dar interacción con los botones del dispositivo</li>
 <li>independientemente de cuál sea el dispositivo la rapidez del programa será la misma</li>
    <ul>
@@ -276,17 +272,14 @@ donde ingrese.
  </tr>
  <tr>
   <td>
-   Como usuario del sistema quiero que tenga un juego interactivo para validar lo aprendido en
-la plataforma y hacer mi experiencia más interactiva y dinámica.
-  </td>
+   Como usuario del sistema quiero que poder tener un espacio de socialización y practica de lo aprendido en el contenido
+  </td> 
   <td>
       <ul>
-    <li>Dar una calificación de acuerdo a como vaya el usuario para comprobar su
-rendimiento y aprendizaje.</li>
+    <li>garantizar una "prueba de conocimiento" através de juegos dinámicos</li>
     <li>Almacenar un porcentaje de respuestas buenas en el juego en la cuenta del usuario
 verificando la cuenta de este.</li>
-    <li>Tener la posibilidad de que el usuario de su opinión de como les parece el juego y de
-que errores tienen.</li>
+    <li>Tener la posibilidad de compartir el contenido en sitios externos a la plataforma/li>
    <ul>
   </td>
  </tr>
@@ -311,8 +304,8 @@ distinción de genero</li>
   </td>
   <td>
       <ul>
-    <li>El administrador recibirá notificación acerca de quien quiera entrar</li>
-    <li>El usuario recibirá una notificación de espera.</li>
+    <li>Posibilidad de crear un debate</li>
+    <li>Que varios usuarios puedan unirse al debate de su interés y comentar simultáneamente</li>
     <li>El usuario recibirá notificación si es rechazado o sigue para la sección del debate.</li>
    <ul>
   </td>
