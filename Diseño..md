@@ -220,7 +220,119 @@ relice una inversión para aportar mejoras al sistema.</td>
 ## Historias de usuario y criterios de aceptación.
 
 ***
-
+<table>
+ <tr>
+  <td>
+   Historia de Usuario
+  </td>
+  <td>
+   Criterio de aceptación
+  </td>
+ </tr>
+ <tr>
+  <td>
+   Como administrador del sistema deseo que el sistema permita el manejo de perfiles de
+usuario, para tener un acceso distinto al de el usuario final y así poder hacer modificaciones al
+aplicativo web
+  </td>
+  <td>
+<ul>
+  <li>Verificar que la cuenta exista dentro del sistema.</li>
+  <li>Verificar el perfil del usuario que está ingresando al sistema.</li>
+</ul>
+  </td>
+ </tr>
+ <tr>
+  <td>
+   Como usuario del aplicativo quiero tener la oportunidad de presentar comentarios diversos
+respecto al contenido presentado en el aplicativo para aclarar mis dudas recibiendo respuesta
+a la misma.
+  </td>
+  <td>
+   <ul>
+    <li>El usuario recibirá un certificado de que su comentario fue enviado correctamente y si
+no aparece deberá enviarlo de nuevo.</li>
+    <li>El administrador también deberá recibir el mensaje de que la respuesta fue enviada y
+recibida.</li>
+    <li>El administrador también deberá recibir el mensaje de que la respuesta fue enviada y
+recibida.</li>
+   <ul>
+  </td>
+ </tr>
+ <tr>
+  <td>
+   Como usuario quiero que el contenido sea adaptable a cualquier dispositivo para ingresar en
+cualquier momento y/o lugar y tener una interfaz agradable dependiendo del dispositivo de
+donde ingrese.
+  </td>
+  <td>
+      <ul>
+    <li>Al girar el movil permitir que la pantalla se ponga horizontal</li>
+    <li>reducir el tamaño al cambiar de dispositivo</li>
+    <li>dar interacción con los botones del dispositivo</li>
+<li>independientemente de cuál sea el dispositivo la rapidez del programa será la misma</li>
+   <ul>
+  </td>
+ </tr>
+ <tr>
+  <td>
+   Como usuario del sistema quiero que tenga un juego interactivo para validar lo aprendido en
+la plataforma y hacer mi experiencia más interactiva y dinámica.
+  </td>
+  <td>
+      <ul>
+    <li>Dar una calificación de acuerdo a como vaya el usuario para comprobar su
+rendimiento y aprendizaje.</li>
+    <li>Almacenar un porcentaje de respuestas buenas en el juego en la cuenta del usuario
+verificando la cuenta de este.</li>
+    <li>Tener la posibilidad de que el usuario de su opinión de como les parece el juego y de
+que errores tienen.</li>
+   <ul>
+  </td>
+ </tr>
+ <tr>
+  <td>
+   Yo como usuario quiero que al ingresar al sistema exista una opción donde se pueda
+separar los temas específicos por cada género y cuando se seleccione se puedan ver
+solo los temas del genero seleccionado.
+  </td>
+  <td>
+      <ul>
+    <li>Cuando el usuario inicie sesión aparecerá la opción de seleccionar el género deseado.</li>
+    <li>Después de crear la cuenta se podrá cambiar el género deseado en &quot;Configuraciones&quot;.</li>
+    <li>Si el usuario lo desea al crear la cuenta o en &quot;Configuraciones&quot; podrá quitar la
+distinción de genero</li>
+   <ul>
+  </td>
+ </tr>
+ <tr>
+  <td>
+   Como usuario quiero que los debates sean en tiempo real.
+  </td>
+  <td>
+      <ul>
+    <li>El administrador recibirá notificación acerca de quien quiera entrar</li>
+    <li>El usuario recibirá una notificación de espera.</li>
+    <li>El usuario recibirá notificación si es rechazado o sigue para la sección del debate.</li>
+   <ul>
+  </td>
+ </tr>
+ <tr>
+  <td>
+   Como usuario del aplicativo web, quiero poder entrar y encontrar diversos vídeos que me
+ayuden a concientizarnos mucho más sobre la sexualidad, así teniendo varias opciones de
+como poder obtener la información ya sea por texto o por un vídeo explicativo.
+  </td>
+  <td>
+      <ul>
+    <li>El usuario recibirá notificación cuando se suba un nuevo video o información.</li>
+    <li>El usuario tendrá la opción de comentar igualmente en el mismo video.</li>
+    <li>El usuario tendrá la opción de recomendar videos para los administradores procedan
+a subirlos.</li>
+   <ul>
+  </td>
+ </tr>
+</table>
 
 
 
