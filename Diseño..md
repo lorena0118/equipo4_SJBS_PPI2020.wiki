@@ -135,16 +135,13 @@ distinción de genero</li>
 
  <tr>
   <td>
-   Como usuario del aplicativo web, quiero poder entrar y encontrar diversos vídeos que me
-ayuden a concientizarnos mucho más sobre la sexualidad, así teniendo varias opciones de
-como poder obtener la información ya sea por texto o por un vídeo explicativo.
+  Como usuario del aplicativo web, quiero encontrar diversos vídeos que me ayuden a mi aprendizaje sobre la sexualidad, así teniendo opciones dinámicas.
+
   </td>
   <td>
       <ul>
-    <li>El usuario recibirá notificación cuando se suba un nuevo video o información.</li>
-    <li>El usuario tendrá la opción de comentar igualmente en el mismo video.</li>
-    <li>El usuario tendrá la opción de recomendar videos para los administradores procedan
-a subirlos.</li>
+    <li>Reproducir multimedia de youtube dentro del aplicativo.</li>
+    <li>Caja de comentarios en el mismo video. </li>
    <ul>
   </td>
  </tr>
@@ -222,6 +219,20 @@ a subirlos.</li>
   </td>
  </tr>
 
+<tr>
+  <td>
+   Como usuario quiero poder crear un foro con un tema de mi interes para que otros usuarios participen
+  </td>
+  <td>
+      <ul>
+    <li>Botón de “añadir” para crear foro.</li>
+    <li>El usuario podrá compartir su foro con demas personas</li>
+    <li>El usuario al crear él foro le llegará notificación al administrador para ser aprobada</li>
+    <li>Si es rechazada el usuario deberá de cambiar de tema o cumplir las reglas </li>
+   <ul>
+  </td>
+ </tr>
+
 </table>
 
 
@@ -240,7 +251,7 @@ a subirlos.</li>
 ***
 ## Prototipo de alta fidelidad
 ***
-https://marvelapp.com/prototype/678d7id/screen/71505930
+[Link de acceso a "Prototipo de alta fidelidad"](https://marvelapp.com/prototype/678d7id/screen/71505930)
 
 
 
