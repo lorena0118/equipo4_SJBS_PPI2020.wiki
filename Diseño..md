@@ -233,7 +233,7 @@ a subirlos.</li>
 
 ***
 
-![Mapa de historias de usuario](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Mapa%20de%20historia%20de%20usaurio.png?raw=true)
+![Mapa de historias de usuario](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/mapa%20de%20historias%20de%20usuario.png?raw=true)
 
 
 
