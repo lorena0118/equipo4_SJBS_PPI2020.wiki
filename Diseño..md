@@ -1,28 +1,7 @@
 ## Prototipo sucio o de baja fidelidad
 
 ***
-
-   ![Prototipo sucio img1](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Prototipo%20sucio0.jpeg?raw=true)
-  
-***
-   ![prototipo sucio img2](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Prototipo%20sucio1.jpeg?raw=true) 
-  
-
-***
-
-   ![prototipo sucio img3](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Prototipo%20sucio2.jpeg?raw=true)
-***
-  
-   ![prototipo sucio img4](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Prototipo%20sucio3.jpeg?raw=true)
-***
-  
-   ![prototipo sucio img5](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Prototipo%20sucio4.jpeg?raw=true)
-***
-  
-   ![prototipo sucio img6](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Prototipo%20sucio5.jpeg?raw=true)
-  
-
-
+[Link de acceso a "Prototipo de baja fidelidad" ](https://marvelapp.com/prototype/4je213i/screen/71645498)
 ***
 
 
@@ -32,14 +11,41 @@
 
 ***
 <table>
+
  <tr>
   <td>
    Historia de Usuario
   </td>
   <td>
-   Criterio de aceptación
+  Criterio de aceptación
   </td>
  </tr>
+
+<tr>
+  <td>
+   Como usuario del sistema deseo tener una cuenta para que la experiencia dentro de la plataforma sea más personalizada.
+  </td>
+  <td>
+      <ul>
+    <li>Formulario para creación de cuenta.</li>
+    <li>textbox para nombre de usuario y contraseña.</li>
+    <li>Botón de ingreso.</li>
+   <ul>
+  </td>
+ </tr>
+
+<tr>
+  <td>
+   Como usuario quiero poder registrarme con cuentas externas a la plataforma para poder enlazar estas redes y tener un acceso más simple al aplicativo.
+  </td>
+  <td>
+      <ul>
+    <li>Los botones con enlace a  redes externas en el registro y al ingresar sesión.</li>
+    <li>Ingreso de contraseña al ingresar o al registrarse y confirmación de la misma.</li>
+   <ul>
+  </td>
+ </tr>
+
  <tr>
   <td>
    Como administrador del sistema deseo que el sistema permita el manejo de perfiles de
@@ -53,6 +59,7 @@ aplicativo web
 </ul>
   </td>
  </tr>
+
  <tr>
   <td>
    Como usuario del aplicativo quiero tener la oportunidad de presentar comentarios diversos
@@ -68,6 +75,7 @@ recibida.</li>
    <ul>
   </td>
  </tr>
+
  <tr>
   <td>
    Como usuario quiero tener una buena experiencia en la plataforma desde cualquier dispositivo.
@@ -81,6 +89,7 @@ recibida.</li>
    <ul>
   </td>
  </tr>
+
  <tr>
   <td>
    Como usuario del sistema quiero que poder tener un espacio de socialización y practica de lo aprendido en el contenido
@@ -94,6 +103,7 @@ verificando la cuenta de este.</li>
    <ul>
   </td>
  </tr>
+
  <tr>
   <td>
    Yo como usuario quiero que al ingresar al sistema exista una opción donde se pueda
@@ -109,6 +119,7 @@ distinción de genero</li>
    <ul>
   </td>
  </tr>
+
  <tr>
   <td>
    Como usuario quiero que los debates sean en tiempo real.
@@ -121,6 +132,7 @@ distinción de genero</li>
    <ul>
   </td>
  </tr>
+
  <tr>
   <td>
    Como usuario del aplicativo web, quiero poder entrar y encontrar diversos vídeos que me
@@ -136,6 +148,80 @@ a subirlos.</li>
    <ul>
   </td>
  </tr>
+
+<tr>
+  <td>
+   Como usuario del sistema quiero poder realizar configuraciones a mi perfil de usuario, cómo cambio de foto, contraseña, cambiar nombre.
+
+  </td>
+  <td>
+      <ul>
+    <li>Pedir ingreso de contraseña para cualquier cambio.</li>
+   <ul>
+  </td>
+ </tr>
+
+<tr>
+  <td>
+   Como usuario del sistema quiero que el aplicativo me permita eliminar mi cuenta cuando yo así lo desee.
+
+  </td>
+  <td>
+      <ul>
+    <li>Botón “eliminar”</li>
+    <li>Pedir ingreso de la contraseña para eliminar cuenta</li>
+    <li>Eliminar cuenta de la base de datos </li>
+   <ul>
+  </td>
+ </tr>
+
+<tr>
+  <td>
+   Yo como usuario quiero tener accesibilidad a una barra de búsqueda con el fin de encontrar lo que yo deseo de una manera más rápida.
+  </td>
+  <td>
+      <ul>
+    <li>Barra de búsqueda, tipo textbox.</li>
+    <li>Botón de “buscar”</li>
+    <li>Para activar la barra de navegación tendrá que dar click en ella y escribir el lugar al que desea ir y presionar la tecla “Enter” o el símbolo de “Lupa”. </li>
+   <ul>
+  </td>
+ </tr>
+
+<tr>
+  <td>
+   Como usuario del aplicativo quiero contar con la opción de  dar me gusta al contenido que me es de interés o a la que le brindo mi aprobación
+  </td>
+  <td>
+      <ul>
+    <li>Botones de me gusta y no me gusta.</li>
+    <li>El usuario verá de inmediato cuando le a dado me gusta o lo contrario a un contenido, y si no es así tendrá que proceder hacerlo de nuevo</li>
+   <ul>
+  </td>
+ </tr>
+
+<tr>
+  <td>
+   Como usuario del aplicativo quiero encontrar los números de entidades externas en salud (líneas amigas) para tener acceso a dichos contactos en caso de necesitarlos.
+  </td>
+  <td>
+      <ul>
+    <li>El usuario contará con los números telefónicos de dichas líneas amigas.</li>
+   <ul>
+  </td>
+ </tr>
+
+<tr>
+  <td>
+   Como usuario quiero poder crear un foro con un tema de mi interes para que otros usuarios participen
+  </td>
+  <td>
+      <ul>
+    <li>El usuario contará con los números telefónicos de dichas líneas amigas.</li>
+   <ul>
+  </td>
+ </tr>
+
 </table>
 
 
