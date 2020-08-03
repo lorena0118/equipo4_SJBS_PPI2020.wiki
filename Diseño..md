@@ -249,6 +249,12 @@ distinción de genero</li>
 
 
 ***
+## Flujo de tareas por funcionalidad.
+
+***
+[Link de acceso a "flujo de tareas por funcionalidad"](https://drive.google.com/file/d/1MEjQf4MqOTA6XkLgHSSo3HedUx9UhnHB/view?usp=sharing)
+
+
 ## Prototipo de alta fidelidad
 ***
 [Link de acceso a "Prototipo de alta fidelidad"](https://marvelapp.com/prototype/678d7id/screen/71505930)
