@@ -69,9 +69,8 @@ a la misma.
   <td>
    <ul>
     <li>Verificar cuenta para realizar comentario</li>
-    <li>El administrador también deberá recibir el mensaje de que la respuesta fue enviada y
-recibida.</li>
-    <li>Crear notificación al administraddor de un nuevo comentario</li>
+    <li>Tanto administrador como usuario recibiran un mensaje del comentario que se realizó</li>
+   
    <ul>
   </td>
  </tr>
