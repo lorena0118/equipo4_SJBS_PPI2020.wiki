@@ -27,9 +27,10 @@
   </td>
   <td>
       <ul>
-    <li>Formulario para creación de cuenta.</li>
-    <li>textbox para nombre de usuario y contraseña.</li>
-    <li>Botón de ingreso.</li>
+    <li>Pedir datos personales básico como nombre, género.</li>
+    <li>Pedir un nombre de usuario y una contraseña con la cual podrá ingresar posteriormente al aplicativo</li>
+    <li>Validar que el nombre de usuario no exista para otra cuenta, y de ser así pedir que se ingrese un nombre de usuario diferente</li>
+    <li>Almacenar nombre de usuario y contraseña</li>
    <ul>
   </td>
  </tr>
@@ -40,8 +41,8 @@
   </td>
   <td>
       <ul>
-    <li>Los botones con enlace a  redes externas en el registro y al ingresar sesión.</li>
-    <li>Ingreso de contraseña al ingresar o al registrarse y confirmación de la misma.</li>
+    <li>Poder registrarse al aplicativo utilizando cuentas externas</li>
+    <li>Recibir la información que la cuenta externa me retorna y almacenarla para un próximo ingreso.</li>
    <ul>
   </td>
  </tr>
@@ -164,9 +165,10 @@ distinción de genero</li>
   </td>
   <td>
       <ul>
-    <li>Botón “eliminar”</li>
+    <li>opción de eliminar cuenta dentro de la ventana de configuraciones</li>
     <li>Pedir ingreso de la contraseña para eliminar cuenta</li>
     <li>Eliminar cuenta de la base de datos </li>
+    <li>Redirigir al usuario a la página de registro inmediatamente la cuenta sea eliminada.</li>
    <ul>
   </td>
  </tr>
@@ -177,9 +179,9 @@ distinción de genero</li>
   </td>
   <td>
       <ul>
-    <li>Barra de búsqueda, tipo textbox.</li>
-    <li>Botón de “buscar”</li>
-    <li>Para activar la barra de navegación tendrá que dar click en ella y escribir el lugar al que desea ir y presionar la tecla “Enter” o el símbolo de “Lupa”. </li>
+    <li>Se podrá buscar cualquier palabra y el aplicativo deberá de buscar coincidencias relacionadas</li>
+    <li>Si no se encuentran coincidencias aparecerá un mensaje de que no se encontró nada relacionado</li>
+    <li>Para activar la barra de navegación tendrá que dar click en ella y escribir el lugar al que desea ir y presionar la tecla “Enter” o el símbolo de “Lupa”</li>
    <ul>
   </td>
  </tr>
@@ -190,8 +192,9 @@ distinción de genero</li>
   </td>
   <td>
       <ul>
-    <li>Botones de me gusta y no me gusta.</li>
-    <li>El usuario verá de inmediato cuando le a dado me gusta o lo contrario a un contenido, y si no es así tendrá que proceder hacerlo de nuevo</li>
+    <li>El usuario podrá ver cuantos me gusta tiene una publicación específica</li>
+    <li>El usuario verá de inmediato cuando le a dado me gusta a un contenido, y si no es así tendrá que proceder hacerlo de nuevo</li>
+    <li>Se podrá quitar el me gusta cuando el usuario así lo requiera </li>
    <ul>
   </td>
  </tr>
@@ -203,34 +206,26 @@ distinción de genero</li>
   <td>
       <ul>
     <li>El usuario contará con los números telefónicos de dichas líneas amigas.</li>
+    <li>El usuario podrá ser remitido a la página oficial de dichas entidades</li>
    <ul>
   </td>
  </tr>
 
 <tr>
   <td>
-   Como usuario quiero poder crear un foro con un tema de mi interes para que otros usuarios participen
+   Como usuario quiero poder crear un foro con un tema de mi interés para que otros usuarios participen
   </td>
   <td>
       <ul>
-    <li>El usuario contará con los números telefónicos de dichas líneas amigas.</li>
+    <li>Espacio de creación de foros, para definir el tema a tratar en el foro</li>
+    <li>El usuario podrá compartir su foro con demás personas </li>
+    <li>El usuario al crear él foro le llegará notificación al administrador para ser aprobada  </li>
+    <li>Si es rechazada el usuario deberá de cambiar de tema o cumplir las reglas   </li>
    <ul>
   </td>
  </tr>
 
-<tr>
-  <td>
-   Como usuario quiero poder crear un foro con un tema de mi interes para que otros usuarios participen
-  </td>
-  <td>
-      <ul>
-    <li>Botón de “añadir” para crear foro.</li>
-    <li>El usuario podrá compartir su foro con demas personas</li>
-    <li>El usuario al crear él foro le llegará notificación al administrador para ser aprobada</li>
-    <li>Si es rechazada el usuario deberá de cambiar de tema o cumplir las reglas </li>
-   <ul>
-  </td>
- </tr>
+
 
 </table>
 
