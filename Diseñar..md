@@ -1,15 +1,15 @@
 ## Prototipo sucio o de baja fidelidad
 
-***
+
 [Link de acceso a "Prototipo de baja fidelidad" ](https://marvelapp.com/prototype/4je213i/screen/71645498)
-***
+
 
 
 
 ***
 ## Historias de usuario y criterios de aceptación.
 
-***
+
 <table>
 
  <tr>
@@ -236,7 +236,7 @@ distinción de genero</li>
 
 ## Mapa de historias de usuario.
 
-***
+
 
 ![Mapa de historias de usuario](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/mapa%20de%20historias%20de%20usuario.png?raw=true)
 
@@ -245,15 +245,23 @@ distinción de genero</li>
 ***
 ## Flujo de tareas por funcionalidad.
 
-***
+
 [Link de acceso a "flujo de tareas por funcionalidad"](https://drive.google.com/file/d/1MEjQf4MqOTA6XkLgHSSo3HedUx9UhnHB/view?usp=sharing)
 
+***
+## Cuadro de objetos
+
+[link de acceso a "Cuadro de objetos"](https://drive.google.com/file/d/1DgVNza_61u9CmzOncYY1UrzU9pno391C/view?usp=sharing)
+
+***
 
 ## Prototipo de alta fidelidad
-***
+
 [Link de acceso a "Prototipo de alta fidelidad"](https://marvelapp.com/prototype/678d7id/screen/71505930)
 
 
 
 
 ***
+## Validación de usuarios
+![Validación de usuarios - prototipo de baja](https://github.com/lorena0118/equipo4_SJBS_PPI2020/blob/master/imagenes/Validaci%C3%B3n%20dise%C3%B1o..JPG?raw=true)
