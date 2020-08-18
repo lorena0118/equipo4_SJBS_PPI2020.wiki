@@ -30,7 +30,7 @@
     <li>Pedir datos personales básico como nombre, género.</li>
     <li>Pedir un nombre de usuario y una contraseña con la cual podrá ingresar posteriormente al aplicativo</li>
     <li>Validar que el nombre de usuario no exista para otra cuenta, y de ser así pedir que se ingrese un nombre de usuario diferente</li>
-    <li>Almacenar nombre de usuario y contraseña</li>
+    <li>Almacenar datos ingresados</li>
    <ul>
   </td>
  </tr>
@@ -70,7 +70,7 @@ a la misma.
   <td>
    <ul>
     <li>Verificar cuenta para realizar comentario</li>
-    <li>Tanto administrador como usuario recibiran un mensaje del comentario que se realizó</li>
+    <li>Tanto administrador como usuario recibirán un mensaje del comentario que se realizó</li>
    
    <ul>
   </td>
@@ -99,7 +99,7 @@ a la misma.
     <li>garantizar una "prueba de conocimiento" através de juegos dinámicos</li>
     <li>Almacenar un porcentaje de respuestas buenas en el juego en la cuenta del usuario
 verificando la cuenta de este.</li>
-    <li>Tener la posibilidad de compartir el contenido en sitios externos a la plataforma/li>
+    <li>Tener la posibilidad de compartir el contenido en sitios externos a la plataforma</li>
    <ul>
   </td>
  </tr>
@@ -113,7 +113,6 @@ solo los temas del genero seleccionado.
   <td>
       <ul>
     <li>Cuando el usuario inicie sesión aparecerá la opción de seleccionar el género deseado.</li>
-    <li>Después de crear la cuenta se podrá cambiar el género deseado en &quot;Configuraciones&quot;.</li>
     <li>Si el usuario lo desea al crear la cuenta o en &quot;Configuraciones&quot; podrá quitar la
 distinción de genero</li>
    <ul>
@@ -154,6 +153,7 @@ distinción de genero</li>
   <td>
       <ul>
     <li>Pedir ingreso de contraseña para cualquier cambio.</li>
+    <li>Editar - actualizar en la base de datos los ajustes realizados</li> 
    <ul>
   </td>
  </tr>
@@ -167,8 +167,8 @@ distinción de genero</li>
       <ul>
     <li>opción de eliminar cuenta dentro de la ventana de configuraciones</li>
     <li>Pedir ingreso de la contraseña para eliminar cuenta</li>
-    <li>Eliminar cuenta de la base de datos </li>
-    <li>Redirigir al usuario a la página de registro inmediatamente la cuenta sea eliminada.</li>
+    <li>Marcar cuenta como desactivada</li>
+    <li>Redirigir al usuario a la página de registro inmediatamente la cuenta sea "eliminada".</li>
    <ul>
   </td>
  </tr>
