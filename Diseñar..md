@@ -97,9 +97,9 @@ a la misma.
   <td>
       <ul>
     <li>garantizar una "prueba de conocimiento" através de juegos dinámicos</li>
-    <li>Almacenar un porcentaje de respuestas buenas en el juego en la cuenta del usuario
-verificando la cuenta de este.</li>
+    <li>Almacenar el porcentaje de respuestas buenas con respecto al total de preguntas,para posteriormente presentar una calificación al usuario.</li>
     <li>Tener la posibilidad de compartir el contenido en sitios externos a la plataforma</li>
+<li>Los juegos serán traídos desde otra plataforma, pero se visualizarán dentro de la aplicación</li>
    <ul>
   </td>
  </tr>
@@ -113,8 +113,7 @@ solo los temas del genero seleccionado.
   <td>
       <ul>
     <li>Cuando el usuario inicie sesión aparecerá la opción de seleccionar el género deseado.</li>
-    <li>Si el usuario lo desea al crear la cuenta o en &quot;Configuraciones&quot; podrá quitar la
-distinción de genero</li>
+    <li>Los temas se subdivirán en temas de interés femenino y en temas de interés femenino</li>
    <ul>
   </td>
  </tr>
