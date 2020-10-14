@@ -1,1 +1,2 @@
-kj
+## Diagrama entidad relación
+## Diagrama relacional
